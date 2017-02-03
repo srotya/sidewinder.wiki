@@ -1,2 +1,27 @@
 Sidewinder is an in-memory timeseries database designed for speed and scalability. It's purpose is to provide storage, retrieval and analysis for time series data generated over the last few days. It can be used to power dashboards and real-time correlations for time series data at scale.
 
+### Concepts
+|  Component       |                                 Notes                              |
+|:-----------------|:------------------------------------------------------------------|
+|   Database       |        A named group of measurements                               |
+| Measurement      |        A category, logically equivalent to a table                 |
+|    Series        | A combination of tags and value field that uniquely identifies a time series|
+| Value Field      |        Name of quantity to be measured                             |
+|     Tag          |        A classifier to help multiplex measurements                 |
+|Retention Policy  |        Time in hours before data is automatically deleted          |
+
+### Capabilities
+
+#### Tags
+Sidewinder allows use of tags to identify time series. Tags are strings and are internally indexed using 32 bit Murmur hash stored as hexadecimal string. Tags are always sorted before being indexed and their indexed versions when concatenated together with the value field name form the row key that identifies a given time series. Time series can be looked up via tags search using index and supported for complex filter conditions is provided.
+
+#### Retention Policy
+Retention policies are extremely critical for Sidewinder, since it's an in-memory database therefore can't retain data for ever. Retention policy helps to automatically reclaim memory by deleting old data points. Retention policies can be applied at all levels i.e. database, measurement and series. Retention policy measured in hours and is converted to an equivalent time bucket count.
+
+#### Time Buckets
+An individual time series is broken into buckets where each bucket is a Gorilla compressed byte buffer. The default bucket size in Sidewinder is 4096 seconds i.e. 1.13 hours. This is the least unit of data that will be accessed each time data is queried. Time range based filtering is performed using predicates, which automatically narrow down the range of data the predicates need to be evaluated against.
+
+
+
+
+
