@@ -13,7 +13,10 @@ Sidewinder is an in-memory timeseries database designed for speed and scalabilit
 ### Capabilities
 
 #### Tags
-Sidewinder allows use of tags to identify time series. Tags are strings and are internally indexed using 32 bit Murmur hash stored as hexadecimal string. Tags are always sorted before being indexed and their indexed versions when concatenated together with the value field name form the row key that identifies a given time series. Time series can be looked up via tags search using index and supported for complex filter conditions is provided.
+Sidewinder supports use of tags to identify time series. Tags are strings, are internally indexed and are always sorted before being indexed. Their indexed versions when concatenated together with the value field name form the row key that identifies a given time series. Time series can be looked up via tags search using index and supported for complex filter conditions is provided.
+
+#### High Dimensionality
+Sidewinder supports the concept of measurements and each measurement can be further branched by the value field i.e. quantity being measured and tags. E.g. cpu is a measurement then value field is usr, sys etc. and tags scope it to a given hostname / ip address.
 
 #### Retention Policy
 Retention policies are extremely critical for Sidewinder, since it's an in-memory database therefore can't retain data for ever. Retention policy helps to automatically reclaim memory by deleting old data points. Retention policies can be applied at all levels i.e. database, measurement and series. Retention policy measured in hours and is converted to an equivalent time bucket count.
