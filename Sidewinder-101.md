@@ -1,6 +1,6 @@
 Sidewinder is an in-memory timeseries database designed for speed and scalability. It's purpose is to provide storage, retrieval and analysis for time series data generated over the last few days. 
 
-Time series data, specially then ones used for monitoring software systems loses it's relevance over time. More importantly data for the last 24, 48 and 60 hours is deemed most import for monitoring needs since those are the usual outage resolution boundaries.
+Time series data, specially then ones used for monitoring software systems loses it's relevance over time. More importantly data for the last 24, 48 and 60 hours is deemed most import for monitoring needs since those are the usual outage resolution boundaries. Additional these windows are usually what frequently get dashboarded as well so fast access to these time windows is a critical performance requirement for a time series database used for monitoring.
 
 ### Concepts
 |  Component       |                                 Notes                              |
