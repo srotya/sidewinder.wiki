@@ -1,5 +1,3 @@
-# Sidewinder <img src="https://github.com/srotya/sidewinder/raw/master/grafana/src/img/logo.png" width="50">
-
 [![Join the chat at https://gitter.im/srotya/sidewinder](https://badges.gitter.im/srotya/sidewinder.svg)](https://gitter.im/srotya/sidewinder?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 
 
