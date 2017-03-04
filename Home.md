@@ -1,4 +1,4 @@
-Sidewinder is an in-memory timeseries database designed for speed and scalability. It's purpose is to provide storage, retrieval and analysis for time series data generated over the last few days. It can be used to power dashboards and real-time correlations for time series data at scale.
+Sidewinder is an in-memory timeseries database designed for speed and scalability. It's purpose is to provide storage, retrieval and analysis for time series data generated over the last few days. It can be used to power dashboards and real-time correlations for time series data at scale. Sidewinder is based on Facebook's Gorilla compression algorithm which helps reduce memory requirements and improves performance.
 
 ### Concepts
 |  Component       |                                 Notes                              |
@@ -21,6 +21,11 @@ Retention policies are extremely critical for Sidewinder, since it's an in-memor
 #### Time Buckets
 An individual time series is broken into buckets where each bucket is a Gorilla compressed byte buffer. The default bucket size in Sidewinder is 4096 seconds i.e. 1.13 hours. This is the least unit of data that will be accessed each time data is queried. Time range based filtering is performed using predicates, which automatically narrow down the range of data the predicates need to be evaluated against.
 
+#### Function Support
+Without any analytical capabilities Sidewinder won't be of much use. Sidewinder supports a set of timeseries mathematical functions that include common operations like derivatives, sum, mean, std dev etc.
+
+#### Archival
+While being a purely in-memory system, Sidewinder does allow archival of timeseries data to persistent media for backup and long term retention needs. Archival backend is externally pluggable with current support for None, Disk, HDFS and S3. Archived data can be restored to a Sidewinder instance whose retention policies are correctly set.
 
 
 
