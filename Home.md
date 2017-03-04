@@ -1,8 +1,7 @@
 # Sidewinder <img src="https://github.com/srotya/sidewinder/raw/master/grafana/src/img/logo.png" width="50">
 
 [![Join the chat at https://gitter.im/srotya/sidewinder](https://badges.gitter.im/srotya/sidewinder.svg)](https://gitter.im/srotya/sidewinder?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
-[![Build Status](https://travis-ci.org/srotya/sidewinder.svg?branch=master)](https://travis-ci.org/srotya/sidewinder)
-[![codecov](https://codecov.io/gh/srotya/sidewinder/branch/master/graph/badge.svg)](https://codecov.io/gh/srotya/sidewinder)
+
 
 Sidewinder is an in-memory timeseries database designed for speed and scalability. It's purpose is to provide storage, retrieval and analysis for time series data
  generated over the last few days. It can be used to power dashboards and real-time correlations for time series data at scale.
