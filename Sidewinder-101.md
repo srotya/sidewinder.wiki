@@ -1,4 +1,6 @@
-Sidewinder is an in-memory timeseries database designed for speed and scalability. It's purpose is to provide storage, retrieval and analysis for time series data generated over the last few days. It can be used to power dashboards and real-time correlations for time series data at scale. Sidewinder is based on Facebook's Gorilla compression algorithm which helps reduce memory requirements and improves performance.
+Sidewinder is an in-memory timeseries database designed for speed and scalability. It's purpose is to provide storage, retrieval and analysis for time series data generated over the last few days. 
+
+Time series data, specially then ones used for monitoring software systems loses it's relevance over time. More importantly data for the last 24, 48 and 60 hours is deemed most import for monitoring needs since those are the usual outage resolution boundaries.
 
 ### Concepts
 |  Component       |                                 Notes                              |
