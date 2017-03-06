@@ -1,3 +1,4 @@
+## Install
 Sidewinder can be installed in one of several different ways depending on the environment your are deploying.
 
 ### Pre-requisite
@@ -24,6 +25,9 @@ To install simply run ```sudo dpkg -i sidewinder-core-0.x.x.deb```
 
 ### Docker
 Official docker image for Sidewinder can be located on Docker Hub: https://hub.docker.com/r/srotya/sidewinder/tags/
+
+## Config
+When using package installation, configuration for Sidewinder is located in the /etc/sidewinder folder with the config.yaml file and sidewinder.properties file with necessary configuration files.
 
 ## Run
 The latest Sidewinder packages (RPM & DEB) also install a Linux service for it which can be run using the 
