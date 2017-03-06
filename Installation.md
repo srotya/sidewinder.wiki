@@ -21,3 +21,6 @@ To upgrade simply run ```sudo rpm -Uv sidewinder-core-0.x.x.rpm```
 Latest Sidewinder RPMs can be downloaded from Maven central e.g. http://search.maven.org/remotecontent?filepath=com/srotya/sidewinder/sidewinder-core/0.0.18/sidewinder-core-0.0.18.rpm
 
 To install simply run ```sudo dpkg -i sidewinder-core-0.x.x.deb```
+
+### Docker
+Official docker image for Sidewinder can be located on Docker Hub: https://hub.docker.com/r/srotya/sidewinder/tags/
