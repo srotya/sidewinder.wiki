@@ -11,7 +11,7 @@ Sidewinder requires Java 8 (Oracle or OpenJDK) which can be installed using:
 
 
 ### Centos 6/7
-Latest Sidewinder RPMs can be downloaded from Maven central e.g. http://search.maven.org/remotecontent?filepath=com/srotya/sidewinder/sidewinder-core/0.0.18/sidewinder-core-0.0.18.rpm
+Latest Sidewinder RPMs can be downloaded from Maven central e.g. http://search.maven.org/remotecontent?filepath=com/srotya/sidewinder/sidewinder-core/0.x.x/sidewinder-core-0.x.x.rpm
 
 To install simply run ```sudo rpm -ivf sidewinder-core-0.x.x.rpm```
 
