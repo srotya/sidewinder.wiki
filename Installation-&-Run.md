@@ -26,4 +26,6 @@ To install simply run ```sudo dpkg -i sidewinder-core-0.x.x.deb```
 Official docker image for Sidewinder can be located on Docker Hub: https://hub.docker.com/r/srotya/sidewinder/tags/
 
 ## Run
-The latest Sidewinder packages (RPM & DEB) also install a Linux service for it which can be run using the ```sudo service sidewinder start``` and logs to ```/var/log/sidewinder.log```
+The latest Sidewinder packages (RPM & DEB) also install a Linux service for it which can be run using the 
+
+```sudo service sidewinder start``` and logs to ```/var/log/sidewinder.log```
