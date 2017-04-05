@@ -9,9 +9,9 @@ Sidewinder comes with several compression schemes with varied level of complexit
 |------------------|-------------------|------------------|-------------------|-------------|
 |       None       |||| Memory |
 |  Delta of Delta  |   | || Memory |
-|      Gorilla     |       17.8M/s     |       28.5M/s    |   450MB / 15.25GB = 33.8x |Consistency issues|
-|  Byzantine-Mem   |       39.3M/s     |       210M/s     |   300MB / 15.25GB = 50x |  None   |
-|  Byzantine-Disk  |       36.7M/s     |       210M/s     |   300MB / 15.25GB = 50x |  None   |
+|      Gorilla     |       17.8M/s     |       28.5M/s    |   15.25GB / 450MB = 33.8x |Consistency issues|
+|  Byzantine-Mem   |       39.3M/s     |       210M/s     |   15.25GB / 300MB = 50x |  None   |
+|  Byzantine-Disk  |       36.7M/s     |       210M/s     |   15.25GB / 300MB = 50x |  None   |
 
 The above tests were performed by writing a single timeseries with 100M data points (ts & value) via these compression schemes. 
 
