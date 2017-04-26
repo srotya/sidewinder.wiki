@@ -1,8 +1,12 @@
 **[Home][home]**
 
-**Technical Documentation**
+**Tech Docs**
 * [Basics][101]
 * [Install][install]
+
+**Integrations**
+* [Grafana][grafana]
+* [Agents][agents]
 
 **Designs**
 * [Clustering][cluster]
@@ -13,3 +17,5 @@
 [install]: https://github.com/srotya/sidewinder/wiki/Install,-Config-&-Run
 [cluster]: https://github.com/srotya/sidewinder/wiki/Cluster
 [compress]: https://github.com/srotya/sidewinder/wiki/Compression
+[grafana]: https://github.com/srotya/sidewinder/wiki/Grafana-Support
+[agents]: https://github.com/srotya/sidewinder/wiki/Data-Collection-Agents
