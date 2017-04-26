@@ -3,4 +3,4 @@
 * [User manual][usermanual]
 
 
-[home]: https://github.com/srotya/sidewinder/wiki
+[home]: https://github.com/srotya/sidewinder/wiki/Overview
