@@ -1,4 +1,4 @@
-[Sidewinder][home]
+**[Sidewinder][home]**
 * [Technical documentation][techdocs]
 * [User manual][usermanual]
 
