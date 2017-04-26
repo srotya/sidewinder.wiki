@@ -3,6 +3,7 @@
 **Tech Docs**
 * [Basics][101]
 * [Install][install]
+* [Production][prod]
 
 **Integrations**
 * [Grafana][grafana]
@@ -19,3 +20,4 @@
 [compress]: https://github.com/srotya/sidewinder/wiki/Compression
 [grafana]: https://github.com/srotya/sidewinder/wiki/Grafana-Support
 [agents]: https://github.com/srotya/sidewinder/wiki/Data-Collection-Agents
+[prod]: https://github.com/srotya/sidewinder/wiki/Production-Deployments
