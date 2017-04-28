@@ -10,13 +10,13 @@
 * [Agents][agents]
 
 **Designs**
-* [Clustering][cluster]
+* [Sharding][shard]
 * [Compression][compress]
 
 [home]: https://github.com/srotya/sidewinder/wiki/Overview
 [101]: https://github.com/srotya/sidewinder/wiki/Sidewinder-101
 [install]: https://github.com/srotya/sidewinder/wiki/Install,-Config-&-Run
-[cluster]: https://github.com/srotya/sidewinder/wiki/Cluster
+[shard]: https://github.com/srotya/sidewinder/wiki/Sharding
 [compress]: https://github.com/srotya/sidewinder/wiki/Compression
 [grafana]: https://github.com/srotya/sidewinder/wiki/Grafana-Support
 [agents]: https://github.com/srotya/sidewinder/wiki/Data-Collection-Agents
