@@ -11,4 +11,3 @@ The performance of this DB comes from the fact that all critical path items are 
 ### Adjacency List Index
 Firstly indices are created per measurement to ensure that the tag index never grows to an unreasonable size. The bigger the tag index the slower it will be to look up or to index new items in it. Indices get hit every time a new datapoint is ingested so tags can be converted to the hashed row keys which is how they are stored in a sorted map. 
 
-### 
