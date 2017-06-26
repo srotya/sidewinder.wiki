@@ -3,6 +3,7 @@
 **Tech Docs**
 * [Basics][101]
 * [Install][install]
+* [Configuration][config]
 * [Production][prod]
 
 **Integrations**
@@ -23,3 +24,4 @@
 [grafana]: https://github.com/srotya/sidewinder/wiki/Grafana-Support
 [agents]: https://github.com/srotya/sidewinder/wiki/Data-Collection-Agents
 [prod]: https://github.com/srotya/sidewinder/wiki/Production-Deployments
+[config]: https://github.com/srotya/sidewinder/wiki/Configuration
