@@ -8,7 +8,7 @@ As mentioned earlier, heap in Sidewinder is used for metadata, tag indexing and 
 For starters ```-Xms4g -Xmx4g``` or ```-Xms8g -Xmx8g``` are very good configurations for production deployments. You can increase these if you have substantial tag count, however having more than 4-5 tags per timeseries should be seriously thought upfront since tags have performance implications for both writes and reads.
 
 ## Things to consider
-Before running Sidewinder in production, understand that at the moment it's an ephemeral database which means **if you stop the process, you will loose all the data**.
+
  
 
 
