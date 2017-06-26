@@ -23,5 +23,3 @@ This file is the actual configuration file for almost everything in Sidewinder. 
 |data.dir|Directory of series metadata and data|/tmp/sidewinder/metadata||
 |index.dir|Directory of index data|/tmp/sidewinder/index||
 |default.series.retention.hours |Number of hours time series are retained before collecting garbage|28||
-
-
