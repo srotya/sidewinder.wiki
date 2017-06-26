@@ -1,6 +1,6 @@
 Always accepting contributions in Sidewinder, here's the layout for how the project is laid out.
 
-**All Pull Requests (PR) must be made against the development branch only**
+** All Pull Requests (PR) must be made against the development branch only **
 
 ## Branches
 Sidewinder has the following base branches:
