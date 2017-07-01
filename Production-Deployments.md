@@ -4,8 +4,8 @@ Sidewinder by default uses Direct Byte Buffer for data storage and heap for meta
 
 As mentioned earlier, heap in Sidewinder is used for metadata, tag indexing and serving requests. Serving requests the prime cause of garbage creation in Sidewinder as it creates a lot of short lived objects.
 
-## Configurations for production
-For starters ```-Xms4g -Xmx4g``` or ```-Xms8g -Xmx8g``` are very good configurations for production deployments. You can increase these if you have substantial tag count, however having more than 4-5 tags per timeseries should be seriously thought upfront since tags have performance implications for both writes and reads.
+## Sizing for production
+For starters ```-Xms4g -Xmx4g``` or ```-Xms8g -Xmx8g``` are very good configurations for production deployments. You can increase these if you have substantial tag count, however having more than 4-5 tags per timeseries should be seriously thought upfront since tags have "serial" performance implications for both writes and reads.
 
 ## Things to consider
 
